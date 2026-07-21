@@ -7,7 +7,7 @@
 * [[5. Diagrama (DER)|5.-Diagrama-Entidade-Relacionamento]]
 * [[6. Validação da Modelagem (3FN)|6.-Validacao-da-Modelagem]]
 * [[7. Views no Banco De Dados|7.-Views]]
-* [[8. Orientação à objetos|8.-Orientação a Objetos]]
+* [[8. Programação Orientada a Objetos|8.-Programação Orientada a Objetos]]
 
 ---
 *Integrantes:*
