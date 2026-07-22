@@ -5,7 +5,7 @@
 * [[3. Modelagem Conceitual|3.-Modelagem-Conceitual]]
 * [[4. Relacionamentos & Regras|4.-Relacionamentos-e-Regras]]
 * [[5. Diagrama (DER)|5.-Diagrama-Entidade-Relacionamento]]
-* [[6. Prototipação |6.-Prototipação]]
+* [[6. Prototipo Do Sistema |6.-Prototipo]]
 * [[7. Validação da Modelagem (3FN)|6.-Validacao-da-Modelagem]]
 * [[8. Views no Banco De Dados|7.-Views]]
 * [[9. Programação Orientada a Objetos|8.-Programação Orientada a Objetos]]
