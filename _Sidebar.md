@@ -6,8 +6,7 @@
 * [[4. Relacionamentos & Regras|4.-Relacionamentos-e-Regras]]
 * [[5. Diagrama (DER)|5.-Diagrama-Entidade-Relacionamento]]
 * [[6. Prototipo Do Sistema |6.-Prototipo]]
-* [[7. Validação da Modelagem (3FN)|7.-Validacao-da-Modelagem]]
-* [[8. Programação Orientada a Objetos|8.-Programação Orientada a Objetos]]
+* [[7. Programação Orientada a Objetos|8.-Programação Orientada a Objetos]]
 * [[9. Views no Banco De Dados|9.-Views]]
 
 
